@@ -1,0 +1,157 @@
+﻿字段名称,字段取值,记录数量,占比
+职位ID,AIJOB1500,1,0.07
+职位ID,AIJOB0001,1,0.07
+职位ID,AIJOB0002,1,0.07
+职位ID,AIJOB0003,1,0.07
+职位ID,AIJOB0004,1,0.07
+职位ID,AIJOB0005,1,0.07
+职位ID,AIJOB0006,1,0.07
+职位ID,AIJOB0007,1,0.07
+职位ID,AIJOB0008,1,0.07
+职位ID,AIJOB0009,1,0.07
+职位ID,AIJOB0010,1,0.07
+职位ID,AIJOB0011,1,0.07
+职位ID,AIJOB1484,1,0.07
+职位ID,AIJOB1483,1,0.07
+职位ID,AIJOB1482,1,0.07
+职位ID,AIJOB1481,1,0.07
+职位ID,AIJOB1480,1,0.07
+职位ID,AIJOB1479,1,0.07
+职位ID,AIJOB1478,1,0.07
+职位ID,AIJOB1477,1,0.07
+职位名称,大语言模型工程师,75,5.0
+职位名称,Robotics Engineer (AI),74,4.93
+职位名称,提示词工程师,71,4.73
+职位名称,Generative AI Engineer,71,4.73
+职位名称,AI产品经理,70,4.67
+职位名称,Multimodal AI Engineer,67,4.47
+职位名称,Senior Data Scientist,66,4.4
+职位名称,AI Compliance Manager,66,4.4
+职位名称,Senior ML Engineer,64,4.27
+职位名称,AI Engineer,64,4.27
+职位名称,AI Business Analyst,62,4.13
+职位名称,数据科学家,61,4.07
+职位名称,Deep Learning Engineer,58,3.87
+职位名称,AI智能体开发工程师,57,3.8
+职位名称,AI Ethics Officer,56,3.73
+职位名称,机器学习工程师,55,3.67
+职位名称,自然语言处理工程师,55,3.67
+职位名称,AI Infrastructure Eng,55,3.67
+职位名称,RAG Engineer,53,3.53
+职位名称,AI Solutions Architect,52,3.47
+细分岗位类别,AI工程,736,49.07
+细分岗位类别,数据科学,127,8.47
+细分岗位类别,治理,122,8.13
+细分岗位类别,机器人技术,74,4.93
+细分岗位类别,产品,70,4.67
+细分岗位类别,业务,62,4.13
+细分岗位类别,基础设施,55,3.67
+细分岗位类别,架构,52,3.47
+细分岗位类别,机器学习运维,51,3.4
+细分岗位类别,数据工程,51,3.4
+细分岗位类别,安全,50,3.33
+细分岗位类别,研究,50,3.33
+经验等级,入门级 (0-2年),385,25.67
+经验等级,首席 (10年以上),381,25.4
+经验等级,中级 (3-5年),370,24.67
+经验等级,高级 (6-9年),364,24.27
+最低教育水平,硕士学位,316,21.07
+最低教育水平,学士学位,311,20.73
+最低教育水平,训练营/自学,297,19.8
+最低教育水平,副学士学位,296,19.73
+最低教育水平,博士学位,280,18.67
+工作城市,San Francisco,92,6.13
+工作城市,London,90,6.0
+工作城市,Beijing,87,5.8
+工作城市,Toronto,85,5.67
+工作城市,Remote,82,5.47
+工作城市,Berlin,81,5.4
+工作城市,Sydney,78,5.2
+工作城市,Austin,77,5.13
+工作城市,Chicago,77,5.13
+工作城市,Zurich,76,5.07
+工作城市,Tokyo,76,5.07
+工作城市,Amsterdam,74,4.93
+工作城市,Singapore,71,4.73
+工作城市,Boston,70,4.67
+工作城市,Seattle,69,4.6
+工作城市,New York,67,4.47
+工作城市,Paris,66,4.4
+工作城市,Los Angeles,63,4.2
+工作城市,Dubai,62,4.13
+工作城市,Bangalore,57,3.8
+国家,美国,515,34.33
+国家,英国,90,6.0
+国家,中国,87,5.8
+国家,加拿大,85,5.67
+国家,全球,82,5.47
+国家,德国,81,5.4
+国家,澳大利亚,78,5.2
+国家,瑞士,76,5.07
+国家,日本,76,5.07
+国家,荷兰,74,4.93
+国家,新加坡,71,4.73
+国家,法国,66,4.4
+国家,阿联酋,62,4.13
+国家,印度,57,3.8
+工作模式,混合办公,686,45.73
+工作模式,完全远程,445,29.67
+工作模式,现场办公,369,24.6
+公司规模,中型企业 (501-5000人),312,20.8
+公司规模,中小企业 (51-500人),300,20.0
+公司规模,大型科技公司 (FAANG+),299,19.93
+公司规模,大型企业 (5000人以上),297,19.8
+公司规模,初创企业 (1-50人),292,19.47
+行业,汽车,138,9.2
+行业,医疗,138,9.2
+行业,政府,136,9.07
+行业,金融,131,8.73
+行业,零售,131,8.73
+行业,能源,130,8.67
+行业,咨询,126,8.4
+行业,媒体,120,8.0
+行业,教育,120,8.0
+行业,制造,114,7.6
+行业,研究,110,7.33
+行业,科技,106,7.07
+所需技能,Cybersecurity|ML Security|Red Teaming|Python|Risk Analysis|Research|Problem Solving|SQL,1,0.07
+所需技能,APIs|Planning Systems|Python|Cloud|SQL|Leadership,1,0.07
+所需技能,Python|Documentation|LLM APIs|Prompt Design|NLP|Testing|Cloud,1,0.07
+所需技能,Vector DBs|Python|Prompt Engineering|Fine-tuning|Agile,1,0.07
+所需技能,Feature Stores|Spark|ETL|Airflow|dbt|SQL|Python|Statistics|SQL|Communication,1,0.07
+所需技能,Data Analysis|Stakeholder Mgmt|Agile|Cloud|Problem Solving|Statistics,1,0.07
+所需技能,Planning Systems|Python|APIs|AutoGen|LangChain|Statistics|Git|Agile,1,0.07
+所需技能,Risk Analysis|Cybersecurity|Python|ML Security|Red Teaming|Git,1,0.07
+所需技能,LLM Fine-tuning|Distributed Systems|MLOps|Python|System Design|Agile|Cloud|Statistics,1,0.07
+所需技能,Python|Text Processing|BERT|Hugging Face|Communication|Agile|Research,1,0.07
+所需技能,Documentation|Prompt Design|Testing|NLP|LLM APIs|Python|Communication,1,0.07
+所需技能,Cloud|Python|Leadership|Enterprise Architecture|Cloud,1,0.07
+所需技能,Kubernetes|PyTorch|SQL|Python|TensorFlow|Problem Solving|Cloud,1,0.07
+所需技能,Python|Prompt Engineering|RAG|Vector DBs|Fine-tuning|Statistics|Communication,1,0.07
+所需技能,Data Analysis|Stakeholder Mgmt|Agile|AI Literacy|Leadership|Git|Agile,1,0.07
+所需技能,ETL|Airflow|Feature Stores|dbt|Problem Solving|Research|Cloud,1,0.07
+所需技能,Vector DBs|Embeddings|LLMs|Search Systems|Python|Agile,1,0.07
+所需技能,Python|Cloud|Monitoring|Kubernetes|Research|Statistics|Problem Solving,1,0.07
+所需技能,Python|Fine-tuning|PyTorch|Vision-Language Models|APIs|Research,1,0.07
+所需技能,TensorFlow|PyTorch|Kubernetes|Leadership|Statistics,1,0.07
+是否高级岗位,否,755,50.33
+是否高级岗位,是,745,49.67
+是否远程友好,是,1131,75.4
+是否远程友好,否,369,24.6
+是否涉及LLM,否,1173,78.2
+是否涉及LLM,是,327,21.8
+薪资等级,高级组 (20-30万美元),467,31.13
+薪资等级,上中级组 (15-20万美元),430,28.67
+薪资等级,中级组 (10-15万美元),396,26.4
+薪资等级,精英组 (>30万美元),140,9.33
+薪资等级,入门组 (<10万美元),67,4.47
+岗位聚合大类,AI技术类,1019,67.93
+岗位聚合大类,安全/治理类,172,11.47
+岗位聚合大类,产品/管理类,132,8.8
+岗位聚合大类,数据类,127,8.47
+岗位聚合大类,研究类,50,3.33
+地理聚合大区,北美,600,40.0
+地理聚合大区,欧洲,387,25.8
+地理聚合大区,亚太,369,24.6
+地理聚合大区,全球远程,82,5.47
+地理聚合大区,中东,62,4.13

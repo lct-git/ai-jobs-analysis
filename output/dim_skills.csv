@@ -1,0 +1,94 @@
+﻿技能ID,技能名称,技能类别
+1,AI Literacy,AI安全、治理与合规
+2,AI Policy,AI安全、治理与合规
+3,APIs,编程语言与开发工具
+4,Advanced Statistics,数据分析与统计研究
+5,Agile,业务管理与通用能力
+6,Airflow,数据工程与数据库
+7,Auditing,AI安全、治理与合规
+8,AutoGen,AI应用开发与集成
+9,BERT,机器学习与深度学习
+10,Business Analysis,业务管理与通用能力
+11,C++,编程语言与开发工具
+12,CI/CD,云计算与DevOps
+13,CNNs,机器学习与深度学习
+14,CUDA,系统架构与工程
+15,Causal Inference,数据分析与统计研究
+16,Cloud,云计算与DevOps
+17,Cloud (AWS/GCP/Azure),云计算与DevOps
+18,Communication,业务管理与通用能力
+19,Computer Vision,计算机视觉与机器人
+20,Control Systems,计算机视觉与机器人
+21,Cybersecurity,AI安全、治理与合规
+22,Data Analysis,数据分析与统计研究
+23,Data Visualization,数据分析与统计研究
+24,Deep Learning,机器学习与深度学习
+25,Deployment,系统架构与工程
+26,Diffusion Models,LLM与生成式AI
+27,Distributed Systems,系统架构与工程
+28,Docker,云计算与DevOps
+29,Documentation,业务管理与通用能力
+30,ETL,数据工程与数据库
+31,EU AI Act,AI安全、治理与合规
+32,Embeddings,LLM与生成式AI
+33,Enterprise Architecture,系统架构与工程
+34,Ethics Frameworks,AI安全、治理与合规
+35,Feature Stores,数据工程与数据库
+36,Fine-tuning,LLM与生成式AI
+37,GPU Computing,系统架构与工程
+38,GenAI APIs,AI应用开发与集成
+39,Git,编程语言与开发工具
+40,Hugging Face,AI应用开发与集成
+41,Image Processing,计算机视觉与机器人
+42,Kubernetes,云计算与DevOps
+43,LLM APIs,AI应用开发与集成
+44,LLM Fine-tuning,LLM与生成式AI
+45,LLM Integration,AI应用开发与集成
+46,LLMs,LLM与生成式AI
+47,LangChain,AI应用开发与集成
+48,Leadership,业务管理与通用能力
+49,Legal Knowledge,AI安全、治理与合规
+50,Linux,云计算与DevOps
+51,ML,机器学习与深度学习
+52,ML Algorithms,机器学习与深度学习
+53,ML Security,AI安全、治理与合规
+54,MLOps,云计算与DevOps
+55,MLflow,机器学习与深度学习
+56,Mathematics,数据分析与统计研究
+57,Monitoring,系统架构与工程
+58,NLP,机器学习与深度学习
+59,Networking,系统架构与工程
+60,Neural Networks,机器学习与深度学习
+61,OpenCV,计算机视觉与机器人
+62,Planning Systems,计算机视觉与机器人
+63,Problem Solving,业务管理与通用能力
+64,Product Strategy,业务管理与通用能力
+65,Prompt Design,LLM与生成式AI
+66,Prompt Engineering,LLM与生成式AI
+67,Publishing,业务管理与通用能力
+68,PyTorch,机器学习与深度学习
+69,Python,编程语言与开发工具
+70,RAG,LLM与生成式AI
+71,ROS,计算机视觉与机器人
+72,Red Teaming,AI安全、治理与合规
+73,Research,数据分析与统计研究
+74,Risk Analysis,AI安全、治理与合规
+75,Risk Assessment,AI安全、治理与合规
+76,Risk Management,AI安全、治理与合规
+77,SQL,数据工程与数据库
+78,Scikit-learn,机器学习与深度学习
+79,Search Systems,AI应用开发与集成
+80,Simulation,计算机视觉与机器人
+81,Spark,数据工程与数据库
+82,Stakeholder Mgmt,业务管理与通用能力
+83,Statistics,数据分析与统计研究
+84,Storage,数据工程与数据库
+85,System Design,系统架构与工程
+86,TensorFlow,机器学习与深度学习
+87,Testing,系统架构与工程
+88,Text Processing,机器学习与深度学习
+89,Tool Use,LLM与生成式AI
+90,Transformers,机器学习与深度学习
+91,Vector DBs,数据工程与数据库
+92,Vision-Language Models,计算机视觉与机器人
+93,dbt,数据工程与数据库
